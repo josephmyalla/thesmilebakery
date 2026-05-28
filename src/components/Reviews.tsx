@@ -13,15 +13,6 @@ const containerVariants = {
   },
 };
 
-const itemVariants = {
-  hidden: { opacity: 0, scale: 0.9 },
-  visible: {
-    opacity: 1,
-    scale: 1,
-    transition: { duration: 0.6 },
-  },
-};
-
 export default function Reviews() {
   return (
     <section id="reviews" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">

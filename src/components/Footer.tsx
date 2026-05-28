@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { MapPin, Heart } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import { facebook, instagram, twitter} from "../assets"
 
 export default function Footer() {

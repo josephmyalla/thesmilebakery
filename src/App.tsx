@@ -7,7 +7,6 @@ import Reviews from './components/Reviews';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
 import ChatBot from './components/ChatBot';
-import ProductPage from './components/ProductPage';
 
 function App() {
   const [isScrolled, setIsScrolled] = useState(false);
